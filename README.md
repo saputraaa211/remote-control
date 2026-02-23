@@ -11,7 +11,8 @@ The project simulates a "Remote Control" network topology, likely focusing on re
 *   **[remote-control.pkt](file:///c:/Users/fx516/Documents/RemoteControl-main/remote-control.pkt)**: The primary Cisco Packet Tracer simulation file.
 *   **[RemoteControl.png](file:///c:/Users/fx516/Documents/RemoteControl-main/RemoteControl.png)**: An image showing the network topology and configuration.
 
-![Network Topology](file:///c:/Users/fx516/Documents/RemoteControl-main/RemoteControl.png)
+<img width="882" height="437" alt="RemoteControl" src="https://github.com/user-attachments/assets/d855f410-b7f3-4068-b050-0ea4927ec156" />
+
 
 ## Getting Started
 
